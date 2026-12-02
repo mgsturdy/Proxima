@@ -10,6 +10,12 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // The private /reports page serves the monthly analytics PDFs straight from
+  // docs/client, so they have to be bundled with those routes.
+  outputFileTracingIncludes: {
+    "/reports": ["./docs/client/*-monthly-analytics.pdf"],
+    "/reports/[slug]": ["./docs/client/*-monthly-analytics.pdf"],
+  },
   async headers() {
     return [
       {
