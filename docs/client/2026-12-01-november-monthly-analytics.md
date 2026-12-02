@@ -19,7 +19,7 @@ subtitle: "proxima.health | November 1–30, 2026"
 
 **Site:** proxima.health | **Period:** November 1--30, 2026 (full month) | **Source:** Vercel Web Analytics
 
-> **November was a steady month for traffic and the best organic month yet for practitioner inquiries.** The site recorded **1,100 pageviews from 539 visitors, 37 per day**, level with October's 38. **Practitioner inquiries rose to 13, spread across 11 separate days**, the highest count outside August's social spike and the highest rate per visitor on record. **Instagram nearly tripled (10 → 28 visitors)**, almost all of it in the first nine days of the month and much of it from the UK. Google was flat (120 → 125). The weak spot is the same as October, and it got worse: **/diagnostics fell back from its October high (262 → 157 pageviews) and produced only 2 signups**, and the quiz still captures an email from only 3 in 10 people who finish it.
+> **November was a steady month for traffic and the best organic month yet for practitioner inquiries.** The site recorded **1,100 pageviews from 539 visitors, 37 per day**, level with October's 38. **Practitioner inquiries rose to 13, spread across 11 separate days**, the highest count outside August's social spike and the highest rate per visitor on record. **Instagram nearly tripled (10 → 28 visitors)**, two thirds of it in the first nine days of the month and much of it from the UK. Google was flat (120 → 125). The weak spot is the same as October, and it got worse: **/diagnostics fell back from its October high (262 → 157 pageviews) and produced only 2 signups**, and the quiz still captures an email from only 3 in 10 people who finish it.
 
 ## Summary
 
@@ -77,7 +77,7 @@ November needs no clean-window adjustment. Per day it is within 2% of October an
 | Mon, Nov 30 | 44 | 16 |
 | **Total** | **1,100** | --- |
 
-- **The first half of the month was stronger than the second.** November 1--15 averaged 41 pageviews per day and November 16--30 averaged 32. Part of that is US Thanksgiving week (November 23--29), and part is that the Instagram traffic stopped after November 9.
+- **The first half of the month was stronger than the second.** November 1--15 averaged 41 pageviews per day and November 16--30 averaged 32. Part of that is US Thanksgiving week (November 23--29), and part is that the Instagram traffic thinned out after November 9.
 - **November 8--11 was the strongest stretch (236 pageviews in four days).** It was not driven by any one source. On November 9, 18 US visitors read 57 pages between them, more than three pages each, across /about, /diagnostics, /interventions and /science. That is a reading pattern, not a share.
 - **November 5 was the busiest single day (72 pageviews, 31 visitors).** Google sent 8 visits and Instagram 3, /diagnostics drew 15 pageviews, and two practitioner inquiries arrived the same day.
 - **The weekday rhythm held, a little softer than October.** Weekdays averaged 41 pageviews and weekends 26 (45 and 20 in October). The weekend figure is lifted by one day, Sunday November 8.
@@ -270,7 +270,7 @@ No site changes other than blog posts shipped in November.
 
 1. **Give /diagnostics a smaller next step.** Add a link to the quiz and a lighter option such as "get the booklet by email" next to the signup form. The signup rate has fallen four months running and reached 2%, while 128 people visited the page. This is the largest leak on the site and the fix is small. Seventh month recommended.
 2. **Rework the quiz email screen.** Ten people finished the quiz and three left an email. Say plainly what they get for it (their result, the booklet, a follow-up from a clinician), or show the result first and ask second.
-3. **Find the Instagram source.** Twenty-eight visitors over two weeks, twelve of them in the UK, is the only new traffic source this month. Whoever posted or linked it is worth knowing and worth thanking. If it was Proxima's own account, it is a sign that regular posting pays.
+3. **Find the Instagram source.** Twenty-eight visitors over three weeks, twelve of them in the UK, is the only new traffic source this month. Whoever posted or linked it is worth knowing and worth thanking. If it was Proxima's own account, it is a sign that regular posting pays.
 4. **Follow up on the investor signals.** BoxGroup (second month), Long Journey (eighth month) and a first PitchBook click-through. If a raise or outreach is under way, this is confirmation that it is being read. Check that the PitchBook profile is current.
 5. **Pull Google Search Console.** Three flat months. It would show which searches reach the site and why fewer of them now land on /diagnostics.
 6. **List the blog.** About 85 posts are ready and Google traffic is not growing by itself. Listing the blog remains the biggest search lever available.
