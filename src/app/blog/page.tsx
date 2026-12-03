@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  { slug: "ammonia-exposure-symptoms", title: "Ammonia Exposure Symptoms: Which Tests Help?", date: "December 3, 2026", category: "Industrial Chemicals" },
   { slug: "sulfur-dioxide-exposure-symptoms", title: "Sulfur Dioxide Exposure Symptoms: Testing Guide", date: "December 1, 2026", category: "Industrial Chemicals" },
   { slug: "ozone-exposure-symptoms", title: "Ozone Exposure Symptoms: When Testing Helps", date: "November 26, 2026", category: "Industrial Chemicals" },
   { slug: "nitrogen-dioxide-exposure-symptoms", title: "Nitrogen Dioxide Exposure Symptoms: Testing Guide", date: "November 24, 2026", category: "Industrial Chemicals" },
