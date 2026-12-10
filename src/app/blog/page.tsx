@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  { slug: "hydrofluoric-acid-exposure-symptoms", title: "Hydrofluoric Acid Exposure Symptoms: Testing Guide", date: "December 10, 2026", category: "Industrial Chemicals" },
   { slug: "chlorine-gas-exposure-symptoms", title: "Chlorine Gas Exposure Symptoms: Which Tests Help?", date: "December 8, 2026", category: "Industrial Chemicals" },
   { slug: "ammonia-exposure-symptoms", title: "Ammonia Exposure Symptoms: Which Tests Help?", date: "December 3, 2026", category: "Industrial Chemicals" },
   { slug: "sulfur-dioxide-exposure-symptoms", title: "Sulfur Dioxide Exposure Symptoms: Testing Guide", date: "December 1, 2026", category: "Industrial Chemicals" },
