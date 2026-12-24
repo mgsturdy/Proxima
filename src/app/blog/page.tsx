@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  { slug: "acrylonitrile-exposure-symptoms", title: "Acrylonitrile Exposure Symptoms: Signs and Testing", date: "December 24, 2026", category: "Industrial Chemicals" },
   { slug: "vanadium-exposure-symptoms", title: "Vanadium Exposure Symptoms: Signs and Testing", date: "December 22, 2026", category: "Heavy Metals" },
   { slug: "phosgene-exposure-symptoms", title: "Phosgene Exposure Symptoms: The Delayed Danger", date: "December 17, 2026", category: "Industrial Chemicals" },
   { slug: "silica-exposure-symptoms", title: "Silica Exposure Symptoms: Which Tests Help?", date: "December 15, 2026", category: "Industrial Chemicals" },
