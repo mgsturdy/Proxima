@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  { slug: "beryllium-exposure-symptoms", title: "Beryllium Exposure Symptoms: Signs and Testing", date: "December 31, 2026", category: "Industrial Chemicals" },
   { slug: "perchlorate-exposure-symptoms", title: "Perchlorate Exposure Symptoms: Thyroid Signs and Testing", date: "December 29, 2026", category: "Industrial Chemicals" },
   { slug: "acrylonitrile-exposure-symptoms", title: "Acrylonitrile Exposure Symptoms: Signs and Testing", date: "December 24, 2026", category: "Industrial Chemicals" },
   { slug: "vanadium-exposure-symptoms", title: "Vanadium Exposure Symptoms: Signs and Testing", date: "December 22, 2026", category: "Heavy Metals" },
